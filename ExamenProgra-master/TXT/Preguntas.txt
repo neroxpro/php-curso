@@ -1,0 +1,79 @@
+¿En que se clasifican los datos?
+Primitivos y Derivados
+Fáciles y Difíciles
+Simples y estructurados
+
+¿Qué es una tabla de verdad en C++?
+Es una tabla que muestra el valor de verdad de una proposición compuesta
+Tabla común
+Tabla simple
+
+Los compiladores de C++ proporcionan:
+Bibliotecas de funciones
+Plazas de información
+Reparticiones bíblicas
+
+¿Para qué sirven las llaves?
+Para delimitar funciones de código
+Para las ideas
+Para señalar
+
+¿Cuál de los siguientes le asigna el valor de x por y a z?
+x = x*y;
+z = x*y;
+z = x+y;
+
+El uso correcto de cout es:
+cout = 10;
+cout(“texto”);
+cout << “texto”;
+
+La forma correcta de inicializar una variable de tipo entero
+float numero = 5;
+char numero = ‘5’;
+int numero = 5;
+
+¿Cuál es la forma correcta de declarar un arreglo dinámico?
+int vec[20];
+int n=20; 
+int *vec = new int[10];
+
+¿Cuál de las siguientes líneas de código declara una matriz de flotantes?
+float matriz[10][10];
+float matriz[10];
+int matriz[10][10];
+
+En base al código for(int i=0; i<=10000; i++) se infiere que
+El loop se ejecuta 9999 veces
+El loop no se ejecuta
+El loop se ejecuta 10000 veces
+
+¿Cuál es la forma correcta de declarar un booleano?
+Bool val = false;
+Bool int = 3;
+Bool val = 2;
+
+Sentencia if que se ejecutaría si var es falso
+if(¡var)
+if(var)
+if(var > 3)
+
+¿cuál condicional permite definir múltiples casos que puede tener una variable y que acción tomar según el caso?
+switch
+while
+for
+
+¿Qué instrucción finaliza un bucle o condicional?
+continue;
+ignore;
+break;
+
+Definición correcta de una estructura
+struct{} nombre;
+nombre{}struct;
+nombre{};
+
+Obtiene modulo de x y
+x/y;
+x%y;
+x+y;

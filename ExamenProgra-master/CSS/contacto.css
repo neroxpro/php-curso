@@ -1,0 +1,23 @@
+body{
+    font-family: 'Raleway', sans-serif;
+    background-color: #cae8ff;
+}
+
+#Contacto h1{
+    text-align: center;
+}
+
+.contenedor{
+    display: grid;
+    grid-gap: 50px;
+    height: 700px;
+
+    grid-template-columns: repeat(2, 700px);
+
+    justify-content: center;
+    align-content: center;
+}
+
+#Direccion{
+    text-align: center;
+}

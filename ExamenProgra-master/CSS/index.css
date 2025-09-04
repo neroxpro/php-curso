@@ -1,0 +1,186 @@
+/* Estilos para la pagina de inicio (index) */
+
+/*Estilos Introduccion*/
+.Introduccion {
+  display: flex;
+  flex: 1;
+}
+
+#Introduccion {
+  font-family: "Raleway", sans-serif;
+  order: 1;
+  flex: 1;
+  text-align: justify;
+  padding-left: 100px;
+  padding-top: 30px;
+}
+
+.Imagen {
+  position: relative;
+}
+
+.Imagen1 {
+  display: block;
+}
+
+.overlay1 {
+  position: absolute;
+  bottom: 0;
+  background: rgb(0, 0, 0);
+  background: rgba(0, 0, 0, 0.5);
+  color: #f1f1f1;
+  width: 300px;
+  transition: 0.5s ease;
+  opacity: 0;
+  color: white;
+  font-size: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.Imagen:hover .overlay1 {
+  opacity: 1;
+}
+
+#Imagen_Introduccion {
+  order: 2;
+  flex: 1;
+  text-align: center;
+  padding-left: 450px;
+  padding-top: 30px;
+}
+
+/*Estilos certificaciones*/
+#certificaciones {
+  text-align: center;
+}
+
+#certificaciones h1 {
+  font-family: "Raleway", sans-serif;
+  padding-bottom: 50px;
+}
+
+#certificaciones img {
+  padding-left: 10px;
+  padding-right: 50px;
+}
+
+/*Estilos instructores*/
+#Instructores h1,
+h3 {
+  text-align: center;
+  font-family: "Raleway", sans-serif;
+}
+
+#Instructores div {
+  padding-left: 450px;
+  padding-top: 20px;
+}
+
+#Instructores tr {
+  text-align: center;
+}
+
+#Instructores img {
+  border-radius: 30%;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+/*Estilos formulario log in*/
+.caja {
+  background: white;
+  border: 1px solid #393939;
+  border-radius: 5px 5px 5px 5px;
+  color: #393939;
+  font-size: 15px;
+}
+
+.btn-borde {
+  padding: 10px;
+  border: 1px solid #007bff;
+  border-radius: 0.25rem;
+  color: #007bff;
+  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out;
+}
+
+.btn-borde:hover,
+.btn-borde:active,
+.btn-borde:focus {
+  color: #fff;
+  background-color: #007bff;
+}
+
+.divilog {
+  margin: 50px;
+}
+
+.carousel-inner img {
+  width: 100%;
+  height: 500px;
+}
+
+body {
+  background-color: #cae8ff;
+  margin: 0px;
+  padding: 0px;
+  font-family: Raleway;
+  position: absolute;
+  padding-bottom: 3rem;
+  min-height: 100vh;
+  width: 100%;
+}
+
+#cursos img {
+  height: 10rem;
+}
+
+.card {
+  align-items: center;
+}
+
+#rowcertificacion {
+  margin-bottom: 3rem;
+}
+
+#empresas img {
+  height: 11rem;
+}
+
+span {
+  margin-right: 10px;
+}
+
+footer {
+  background-color: #393939;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+
+footer .col {
+  padding-top: 0.5rem;
+}
+
+footer img {
+  height: 2rem;
+  width: auto;
+}
+
+footer p {
+  color: #f4f4f4;
+}
+
+footer a {
+  text-decoration: none;
+  color: #f4f4f4;
+}
+
+#separador:hover {
+  text-decoration: none;
+  color: #f4f4f4;
+  cursor: default;
+}
+
+#centro {
+  text-align: center;
+}

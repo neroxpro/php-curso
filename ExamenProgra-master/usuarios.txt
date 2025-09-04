@@ -1,0 +1,10 @@
+isc5 uaa
+pedro contra
+admin uaa
+juanx nojuan juan_lopez juan@gmail.com
+juanx popoplao juan_lopez juan@gmail.com
+fel uaa felipe_martinez felmar@gmail.com 
+ijflores 123456 IRWIN_FLORES ijflores@gmail.com 
+ijflores2 123456 IRWIN_FLORES ijflores@gmail.com 
+ijflores3 123456 IRWIN_FLORES ijflores@gmail.com 
+juan 123456 juan_perez pp@gmail.com 

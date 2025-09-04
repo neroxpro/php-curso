@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-1: #050304;
+  --color-header: #044569;
+  --color-fondo: #052236;
+  --color-4: #290905;
+  --color-5: #0490bc;
+  --color-texto1: #cae8ff;
+  --color-texto2: #b4200d;
+  --color-texto3: #f4f6fc;
+}
+
+.izquierda {
+  background: var(--color-fondo);
+  height: 50vh;
+  width: 50%;
+}
+
+.derecha {
+  background: url(../Images/Somos.jpg);
+  background-size: cover;
+  background-position: center;
+  width: 50%;
+  height: 50vh;
+}
+
+#pantalla-dividida {
+  display: flex;
+}
+
+.medio {
+  color: var(--color-texto3);
+}
+
+footer {
+  background: var(--color-fondo);
+  color: white;
+}
+
+h1 {
+  color: var(--color-texto1);
+  font-size: 60px;
+  width: 50%;
+  margin: auto;
+  margin-bottom: 40px;
+}
+
+p {
+  font-size: 30px;
+  line-height: 30px;
+  width: 50%;
+  margin: auto;
+  color: var(--color-texto1);
+}
+
+#redireccionamiento {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+#c1 {
+  padding: 15px;
+  margin: o auto;
+  border: 1px solid black;
+  text-align: center;
+  font-family: "Roboto", sans-serif;
+  font-size: 20px;
+}
